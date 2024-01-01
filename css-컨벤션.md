@@ -1,1 +1,1 @@
-css
+module.scss를 사용
